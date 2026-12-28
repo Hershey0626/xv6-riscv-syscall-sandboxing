@@ -1,4 +1,4 @@
-## Lab 6
+## Syscall Sandboxing: xv6-riscv pledge
 
 ### Design decisions
 - The mask and a seperate 'pledged' flag live in 'struct proc'. The flag is seperate because a mask of 0 would otherwise mean both "never pledged" and "block everything."
