@@ -1,12 +1,10 @@
-# Lab 6: Syscall Sandboxing
+# Syscall Sandboxing: xv6-riscv pledge
 
 ## Partners
 
-Xinrou Zhang, Zha15925
+Xinrou Zhang
 
-Harshita Srikanth, srika149
-
-Practical section: PRA0101
+Harshita Srikanth
 
 ## The Problem
 
