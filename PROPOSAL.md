@@ -54,7 +54,3 @@ The 'user/lab6test.c' test:
 Measurement: Count how many syscall attempts were blocked ('blocked_count') and compare 'usertests -q' pass/fail status before and after our changes. 
 
 Baseline: usertests -q passes today; cowtest and fattest do not pass on the starter code. 
-
-## Fallback
-
-<n/a>
