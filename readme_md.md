@@ -2,10 +2,10 @@
 
 An implementation of allowlist-based system call sandboxing for `xv6-riscv` via a new `pledge()` system call. After setup, a process can permanently drop unneeded system calls, with restrictions enforced at dispatch time in the kernel and inherited safely across `fork()`.
 
-- **Course / Section:** Practical section `PRA0101`
 - **Partners:**
-  - Xinrou Zhang (`Zha15925`)
-  - Harshita Srikanth (`srika149`)
+  - Xinrou Zhang
+  - Harshita Srikanth
+    
 - **Additional Docs:** [`PROPOSAL.md`](PROPOSAL.md) · [`Notes.md`](Notes.md) · [`LICENSE`](LICENSE)
 
 ---
