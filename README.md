@@ -1,4 +1,4 @@
-# Lab 6: Syscall Sandboxing (`xv6-riscv`)
+# Syscall Sandboxing (`xv6-riscv`)
 
 An implementation of allowlist-based system call sandboxing for `xv6-riscv` via a new `pledge()` system call. After setup, a process can permanently drop unneeded system calls, with restrictions enforced at dispatch time in the kernel and inherited safely across `fork()`.
 
