@@ -1,0 +1,12 @@
+*.o
+*.d
+*.asm
+*.sym
+*.img
+kernel/kernel
+xv6-riscv/kernel/kernel
+xv6-riscv/fs.img
+xv6-riscv/fat.img
+xv6-riscv/user/_*
+spd/
+wut/
